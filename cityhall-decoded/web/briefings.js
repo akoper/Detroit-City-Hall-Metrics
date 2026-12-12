@@ -2,71 +2,75 @@
 window.CHD_BRIEFINGS = {
  "model": "claude-sonnet-5-5",
  "generated": "2026-12-12",
- "digest": "26d2cc0265072d72",
- "overview": "Detroit's job market and home values fell sharply through the 2008-09 recession and the bankruptcy years, then recovered under Mike Duggan, though unemployment (10.0% in 2025) is still more than double the U.S. rate (4.3%). Population fell in every term and was 649,095 in 2025, though it has risen each year since 2022. Emergency response times improved a great deal, but the figures come from reports and measurement methods changed. School test results stay far below national levels, and the mayor does not run the schools. Infant mortality has barely moved, and the data is noisy.",
+ "digest": "0213560c53155944",
+ "overview": "Detroit's story since 2005 is a deep fall followed by a partial recovery. Through the 2008-09 recession, the 2013-14 bankruptcy and the state emergency manager era, jobs, population and home values dropped sharply. Under Mike Duggan (2014-2025), violent crime, unemployment, home values, jobs, and emergency response times all improved, and population has grown since 2022. Population is still well below 2005, violent crime is still far above the U.S. rate, and grade 4 and 8 reading proficiency in Detroit schools is lower now than in 2013. The schools are run by their own board, not the mayor.",
  "metrics": {
+  "violent": {
+   "headline": "Violent crime fell to 1,637.2 per 100,000 in 2025",
+   "briefing": "The rate fell from 2,540.5 in 2005 to 1,637.2 in 2025, the lowest in the data. It dropped during every mayor's term, with the largest decline (-458.4) during Mike Duggan's term (2013 to 2025). It rose in 2020 and 2021 (2,270.1 and 2,282.7) and is still far above the U.S. rate of 329.8 in 2025."
+  },
   "unemployment": {
-   "headline": "Unemployment fell from 18.8% to 10.0% under Duggan, but is still high",
-   "briefing": "Detroit's rate peaked at 25.0% in 2010 and was 18.8% in 2013. During Mike Duggan's term it fell by 8.8 points to 10.0% in 2025, with a low of 7.3% in 2023. The 2025 figure averages 11 months because of the federal shutdown, and the U.S. rate was 4.3% that year."
+   "headline": "Unemployment is 10.0% in 2025, down from the 25.0% peak",
+   "briefing": "The rate rose during the terms of Kilpatrick (+2.1 points), Cockrel (+10.6) and Bing (+3.1), peaking at 25.0% in 2010 after the recession. It fell 8.8 points during Duggan's term, with a COVID spike to 21.0% in 2020 and a low of 7.3% in 2023. The U.S. rate was 4.3% in 2025, and Detroit's 2025 figure averages only 11 months because of the federal shutdown."
   },
   "employed": {
-   "headline": "Working residents fell by 87,714 under Bing, then regained 27,402 under Duggan",
-   "briefing": "The number of Detroit residents with a job dropped from 318,579 in 2005 to a low of 205,900 in 2011. During Dave Bing's term it fell by 87,714 (2008 to 2013), then rose by 27,402 during Mike Duggan's term to 238,202 in 2025. That is still well below 2005, and COVID caused a dip to 211,252 in 2020."
+   "headline": "238,202 Detroiters have a job, below the 2005 level",
+   "briefing": "The number of employed residents fell from 318,579 in 2005 to a low of 205,900 in 2011. It rose by 27,402 during Duggan's term (2013 to 2025), reaching 240,448 in 2024 before slipping to 238,202 in 2025. That is still about 80,000 fewer than in 2005, partly because the population is smaller."
   },
   "population": {
-   "headline": "Population fell in every term, to 649,095 in 2025",
-   "briefing": "Detroit went from 837,407 residents in 2005 to 649,095 in 2025. Every mayoral term shows a loss, including 42,891 during Mike Duggan's term. The low was 634,219 in 2022, and the city has grown each year since. The 2020 Census reset the estimates, which explains part of the drop from 2019 to 2020."
+   "headline": "Population is 649,095, growing since 2022 but far below 2005",
+   "briefing": "Detroit fell from 837,407 in 2005 to 634,219 in 2022. Every mayor's term ended with fewer people than it began, including Duggan's (-42,891 from 2013 to 2025). The city has grown each year since 2022, and the 2020 drop reflects the Census count resetting the estimates."
   },
   "home_value": {
-   "headline": "Typical home value rebounded to $79,127 after collapsing to $19,935",
-   "briefing": "Values fell from $89,042 in 2006 to $19,935 in 2012, with losses under Kilpatrick, Cockrel and Bing. During Mike Duggan's term they rose $57,113 to $79,127 in 2025. These are not adjusted for inflation, and values have been roughly flat since 2022."
+   "headline": "Typical home value is $79,127, back near its 2006 peak",
+   "briefing": "Values fell from $89,042 in 2006 to a low of $19,935 in 2012, during the recession and foreclosure crisis. They rose $57,113 during Duggan's term (2013 to 2025). The figures are not adjusted for inflation, so in real terms the recovery is smaller than it looks."
   },
   "naep_read_4": {
-   "headline": "Grade 4 reading proficiency fell to 4.7%, far below the U.S. 30.5%",
-   "briefing": "Detroit rose from 5.3% in 2009 to 7.5% in 2013 during Dave Bing's term, then fell 2.8 points to 4.7% in 2024 during Mike Duggan's term. The U.S. figure was 30.5% in 2024. The mayor does not run the schools, which are overseen by their own board."
+   "headline": "Grade 4 reading proficiency fell to 4.7%, the lowest on record",
+   "briefing": "Detroit's rate rose from 5.3% in 2009 to 7.5% in 2013, then fell 2.8 points to 4.7% in 2024. The U.S. figure was 30.5% in 2024. The mayor does not run the schools, which are overseen by their own board."
   },
   "naep_math_4": {
-   "headline": "Grade 4 math proficiency doubled since 2009 to 6.5%",
-   "briefing": "The share of proficient students rose from 3.1% in 2009 to 4.2% in 2013, then to 6.5% in 2024, a record high for Detroit. It fell to 3.2% in 2022 before recovering. The U.S. figure was 39.4% in 2024, and the school board, not the mayor, runs the schools."
+   "headline": "Grade 4 math proficiency reached 6.5% in 2024, the highest yet",
+   "briefing": "The rate rose from 3.1% in 2009 to 4.2% in 2013 and 6.5% in 2024, after dipping to 3.2% in 2022. The U.S. figure was 39.4% in 2024, so Detroit remains far behind. The schools are governed by their own board, not the mayor."
   },
   "naep_read_8": {
-   "headline": "Grade 8 reading proficiency slipped from 8.6% to 6.0%",
-   "briefing": "Detroit rose from 6.9% in 2009 to 8.6% in 2013, then fell 2.6 points to 6.0% in 2024, with a low of 5.3% in 2022. The U.S. rate was 28.7% in 2024, and national scores also fell after 2019. The schools have their own board, separate from the mayor."
+   "headline": "Grade 8 reading proficiency slipped to 6.0% from 8.6% in 2013",
+   "briefing": "The rate rose from 6.9% in 2009 to 8.6% in 2013, then fell 2.6 points to 6.0% in 2024, with a low of 5.3% in 2022. The U.S. figure was 28.7% in 2024. School governance sits with the district's board, not the mayor."
   },
   "naep_math_8": {
-   "headline": "Grade 8 math proficiency stayed low at 3.9%, versus U.S. 26.9%",
-   "briefing": "Detroit fell from 4.2% in 2009 to 3.3% in 2013, then climbed to 4.8% in 2017 and 2019. It ended 2024 at 3.9%, which is 0.6 points above 2013. The U.S. rate fell to 26.9% in 2024, and the schools are run by their own board."
+   "headline": "Grade 8 math proficiency is 3.9%, below its 2017-19 high of 4.8%",
+   "briefing": "The rate fell from 4.2% in 2009 to 3.3% in 2013, then rose to 4.8% in 2017 and 2019 before sliding to 3.9% in 2024. The U.S. figure was 26.9% in 2024. The schools have their own board, separate from the mayor."
   },
   "infant_mortality": {
-   "headline": "Infant mortality is essentially unchanged, 13.4 per 1,000 in 2025",
-   "briefing": "The rate was 16.0 in 2005 and 13.4 in 2025, with a low of 11.0 in 2019 and a high of 16.7 in 2018. Year-to-year swings are partly noise, since the confidence interval is about \u00b12.5. During Mike Duggan's term it rose 0.4, which is too small to call a real trend."
+   "headline": "Infant mortality is 13.4 per 1,000, little changed since 2005",
+   "briefing": "The rate went from 16.0 in 2005 to 13.4 in 2025, with an 11.0 low in 2019 and 16.7 high in 2018. It fell during the Kilpatrick and Bing terms and rose slightly (+0.4) during Duggan's. Yearly swings are partly noise, since the margin of error is about \u00b12.5, so small changes should not be over-read."
   },
   "ems_response": {
-   "headline": "EMS priority response fell from 22 to 7.37 minutes",
-   "briefing": "Reported times were 20 minutes in 2010 and 22 in 2012, then 13.47 in 2014 and 7.37 in 2024. During Mike Duggan's term the drop was 6.1 minutes. The figures come from news and city reports with differing methods, and several years are missing."
+   "headline": "EMS response time dropped from 22 minutes to 7.37",
+   "briefing": "Priority-call response times were 20 minutes in 2010 and 22 in 2012 during Dave Bing's term. They fell to 13.47 in 2014 and 7.37 in 2024, an improvement of 6.1 minutes during Duggan's term. Years are missing and measurement methods differ, so treat the comparison as a rough guide."
   },
   "police_response": {
-   "headline": "Police Priority 1 response fell from 50 to 12.58 minutes",
-   "briefing": "The reported time was 50 minutes in 2013 and 12.58 in 2023, a 37.42 minute drop during Mike Duggan's term. Most of the gain was by 2014, when it was reported as 17. The department changed its measurement method more than once, so early and late figures may not compare cleanly, and there are no data after 2023."
+   "headline": "Police response to top-priority calls fell from 50 to 12.58 minutes",
+   "briefing": "Reported Priority 1 response times were 50 minutes in 2013, 17 in 2014, 12 in 2019 and 12.58 in 2023, a drop of 37.42 minutes during Duggan's term. The department changed how it measures response times more than once, so the size of the improvement is uncertain. Data after 2023 is not available."
   },
   "general_fund": {
-   "headline": "General Fund budget grew to $1.59 billion in FY2026",
-   "briefing": "The adopted budget was $996.3 million in FY2014, during the bankruptcy period, and $1.47 billion in FY2025, a rise of $477.8 million. The FY2026 budget, adopted under Mike Duggan in 2025, is $1.59 billion. These are nominal dollars, not adjusted for inflation, and some years are missing."
+   "headline": "General Fund budget is $1.59 billion for FY2026",
+   "briefing": "The adopted budget was $996 million in FY2014, during the bankruptcy, and rose to $1.47 billion in FY2025. It is $1.59 billion in FY2026, adopted under Duggan. These are unadjusted dollars and are context, not a measure of good or bad."
   },
   "police_budget": {
-   "headline": "Police budget rose to $455.4 million in FY2026",
-   "briefing": "The police budget was $421.9 million in FY2011 and fell to $289.9 million in FY2015. It rose $151.9 million to $441.9 million by FY2025. FY2026, adopted under Duggan in 2025, is $455.4 million. Figures are nominal dollars and some years are missing."
+   "headline": "Police budget is $455.4 million in FY2026",
+   "briefing": "It was $421.9 million in FY2011 and $289.9 million in FY2015, then rose $151.9 million to $441.9 million in FY2025. FY2026, adopted under Duggan, is $455.4 million. Figures are unadjusted and some years are missing."
   },
   "positions": {
-   "headline": "Budgeted city jobs fell from 15,751 to 9,914, then recovered to 11,396",
-   "briefing": "Positions dropped from 15,751 in FY2006 to 9,914 in FY2014. Part of that drop reflects functions moved out of city government in the restructuring, so it is not all service cuts. Positions have grown since, to 11,396 in FY2026, and some years are missing."
+   "headline": "City positions are 11,396, down from 15,751 in 2006",
+   "briefing": "Budgeted positions fell from 15,751 in FY2006 to 9,914 in FY2014, then rose to 11,396 in FY2026. Part of the drop came from functions moved out of city government in the 2013-14 restructuring, not only service cuts. Several years are missing."
   }
  },
  "mayors": {
-  "Kwame Kilpatrick": "From 2005 to 2008, unemployment rose 2.1 points to 15.7%, the number of employed residents fell by 20,065, and population fell by 81,024. Home values fell by $15,346. Infant mortality improved from 16.0 to 14.8, and budgeted positions fell by 475 (FY2006 to FY2008). The recession began toward the end of this term.",
-  "Kenneth Cockrel Jr.": "During this short term (2008 to 2009), the recession hit Detroit hard. From 2007 to 2009, unemployment rose 10.6 points to 24.3%, 30,233 fewer residents were employed, and home values fell by $51,717 to $36,175. Population fell by 53,843. Infant mortality was unchanged at 14.8.",
-  "Dave Bing": "From 2008 to 2013, unemployment rose 3.1 points to 18.8%, after peaking at 25.0% in 2010. The number of employed residents fell by 87,714, population by 64,397, and home values by $47,340, to $22,014. Infant mortality improved from 14.8 to 13.0, and positions fell by 2,332 by FY2012. EMS times were reported at 20 minutes in 2010 and 22 in 2012. Grade 4 reading and math and grade 8 reading proficiency rose in 2009 to 2013, while grade 8 math fell.",
-  "Mike Duggan": "From 2013 to 2025, which includes the bankruptcy exit in 2014 and COVID, unemployment fell 8.8 points to 10.0%, 27,402 more residents had jobs, and home values rose $57,113. Population still fell by 42,891, though it has grown since 2022. EMS and police response times improved sharply in reported figures. Infant mortality rose 0.4 to 13.4, and reading proficiency fell in grades 4 and 8 while math rose. Budgets and positions grew from their 2014 lows.",
-  "Mary Sheffield": "Mary Sheffield took office on 2026-01-01, so there is little outcome data for her term. The only measures are budgets and staffing: FY2027 is her first budget. The FY2026 General Fund of $1.59 billion, up $113.5 million, and police budget of $455.4 million, up $13.6 million, were adopted under Mike Duggan. Positions are 11,396, up 250. These changes should not be credited to her."
+  "Kwame Kilpatrick": "From 2005 to 2008, violent crime fell 163.1 to 2,377.4 per 100,000. Unemployment rose from 13.6% to 15.7%, population fell by 20,065 workers' worth of jobs (employment down 20,065) and 81,024 residents, and home values dropped $15,346. Budgeted positions slipped from 15,751 to 15,276. Infant mortality improved from 16.0 to 14.8.",
+  "Kenneth Cockrel Jr.": "During his short term (2008-09), the recession hit hard. Unemployment rose 10.6 points to 24.3% from 2007 to 2009, employment fell by 30,233, and home values fell $51,717 to $36,175. Violent crime edged down 33.6, to 2,474.7, and infant mortality was flat at 14.8.",
+  "Dave Bing": "From 2008 to 2013, violent crime fell 281.8 to 2,095.6, but unemployment rose 3.1 points to 18.8% and employment fell by 87,714. Home values dropped $47,340 to $22,014 and population fell by 64,397. Budgeted positions fell by 2,332 by FY2012. Infant mortality improved 1.8 to 13.0, and grade 4 reading rose 2.2 points. The term included the recession and ended as the 2013 emergency manager and bankruptcy began.",
+  "Mike Duggan": "From 2013 to 2025, violent crime fell 458.4 to 1,637.2, unemployment fell 8.8 points to 10.0%, 27,402 more residents had jobs, and home values rose $57,113. EMS and police response times both fell sharply, though measurement changed. Population still fell by 42,891 over the term, though it grew after 2022. Infant mortality rose 0.4, and grade 4 and 8 reading proficiency fell, though schools are not run by the mayor. The term includes the bankruptcy exit in December 2014 and COVID in 2020.",
+  "Mary Sheffield": "She took office in January 2026, so there is little outcome data yet. The FY2026 budget, adopted under Duggan, has a General Fund of $1.59 billion, a police budget of $455.4 million and 11,396 positions. FY2027 is the first budget she adopts, so her results will show in the coming years."
  }
 };

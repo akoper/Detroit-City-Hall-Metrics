@@ -2,6 +2,75 @@
 window.CHD = {
  "metrics": [
   {
+   "id": "violent",
+   "section": "Public safety",
+   "tier": "primary",
+   "title": "Violent crime rate",
+   "why": "Homicide, rape, robbery and aggravated assault reported to police.",
+   "unit": "per 100,000 residents",
+   "better": "down",
+   "decimals": 0,
+   "source": {
+    "label": "FBI Crime Data Explorer (Uniform Crime Reporting)",
+    "url": "https://cde.ucr.cjis.gov/"
+   },
+   "note": "Detroit's rate is the FBI's reported offense count divided by the Census population estimate (the FBI's own 2005\u20132009 rates used an overstated population of ~900,000).",
+   "series": [
+    {
+     "name": "Detroit",
+     "values": {
+      "2005": 2540.5,
+      "2006": 2634.6,
+      "2007": 2508.3,
+      "2008": 2377.4,
+      "2009": 2474.7,
+      "2010": 2386.5,
+      "2011": 2163.1,
+      "2012": 2145.3,
+      "2013": 2095.6,
+      "2014": 1995.2,
+      "2015": 1751.3,
+      "2016": 2025.9,
+      "2017": 2035.9,
+      "2018": 2003.2,
+      "2019": 1944.2,
+      "2020": 2270.1,
+      "2021": 2282.7,
+      "2022": 2001.2,
+      "2023": 1980.9,
+      "2024": 1803.5,
+      "2025": 1637.2
+     }
+    },
+    {
+     "name": "U.S.",
+     "values": {
+      "2005": 483.0,
+      "2006": 486.9,
+      "2007": 477.9,
+      "2008": 463.6,
+      "2009": 436.8,
+      "2010": 408.1,
+      "2011": 390.1,
+      "2012": 390.7,
+      "2013": 378.2,
+      "2014": 373.7,
+      "2015": 384.6,
+      "2016": 399.5,
+      "2017": 397.4,
+      "2018": 384.8,
+      "2019": 381.0,
+      "2020": 399.3,
+      "2021": 360.6,
+      "2022": 398.1,
+      "2023": 385.5,
+      "2024": 363.4,
+      "2025": 329.8
+     }
+    }
+   ]
+  },
+  {
    "id": "unemployment",
    "section": "Jobs & income",
    "tier": "primary",
@@ -932,7 +1001,7 @@ window.CHD = {
  },
  "pending": [
   "Census (income, poverty, housing, degrees)",
-  "FBI crime data"
+  "FBI homicide and property crime (demo key rate-limited)"
  ],
  "firstYear": 2005
 };

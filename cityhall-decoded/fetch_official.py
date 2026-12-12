@@ -34,14 +34,14 @@ FBI_ORI = "MI8234900"  # Detroit Police Department
 FBI_KEY_ENV = "FBI_API_KEY"
 
 
-def cached_get(name: str, url: str, params: dict) -> dict:
+def cached_get(name: str, url: str, params: dict, attempts: int = 5) -> dict:
     """GET JSON once and keep it in raw/; retries politely on 429 rate limits."""
     path = RAW / f"{name}.json"
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
-    for attempt in range(5):
+    for attempt in range(attempts):
         r = httpx.get(url, params=params, timeout=120)
-        if r.status_code != 429:
+        if r.status_code != 429 or attempt == attempts - 1:
             break
         wait = 60 * (attempt + 1)
         print(f"  rate-limited, waiting {wait}s...", flush=True)
@@ -169,11 +169,16 @@ def fbi() -> dict:
     api_key = os.getenv(FBI_KEY_ENV) or "DEMO_KEY"
     out = {}
     for code, name in offenses.items():
-        d = cached_get(
-            f"fbi_{code}",
-            f"https://api.usa.gov/crime/fbi/cde/summarized/agency/{FBI_ORI}/{code}",
-            {"from": f"01-{FIRST_YEAR}", "to": f"12-{LAST_FULL_YEAR}", "API_KEY": api_key},
-        )
+        try:
+            d = cached_get(
+                f"fbi_{code}",
+                f"https://api.usa.gov/crime/fbi/cde/summarized/agency/{FBI_ORI}/{code}",
+                {"from": f"01-{FIRST_YEAR}", "to": f"12-{LAST_FULL_YEAR}", "API_KEY": api_key},
+                attempts=5 if api_key != "DEMO_KEY" else 1,
+            )
+        except httpx.HTTPStatusError as exc:  # keep the offenses we already have
+            print(f"  skipped {name}: {exc.response.status_code}", flush=True)
+            continue
         rates = d["offenses"]["rates"]
         actual = d["offenses"]["actuals"]["Detroit Police Department Offenses"]
         series = {
