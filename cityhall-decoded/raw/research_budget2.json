@@ -1,0 +1,241 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Adopted General Fund budget",
+        "unit": "dollars",
+        "points": [
+          {
+            "year": 2014,
+            "value": 996324442,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-05/city_of_detroit_fy_2015-17_triennial_budget.pdf"
+          },
+          {
+            "year": 2017,
+            "value": 1077200000,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/Section%20A%20Overview.pdf"
+          },
+          {
+            "year": 2018,
+            "value": 1077000000,
+            "source_url": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf"
+          },
+          {
+            "year": 2019,
+            "value": 1070000000,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-12/Budget%20in%20Brief%20-%20Final%20-%2010%2024%2018%20%281%29.pdf"
+          },
+          {
+            "year": 2020,
+            "value": 1143283981,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/FY_20_Adopted_Budget_FINAL_7_11_19.pdf"
+          },
+          {
+            "year": 2021,
+            "value": 1023976879,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 1138413354,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf"
+          },
+          {
+            "year": 2023,
+            "value": 1223197061,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/City%20of%20Detroit%20FY2023-2024%20Adopted%20Budget%20and%20FYP%20w-links.pdf"
+          },
+          {
+            "year": 2024,
+            "value": 1319487321,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/City%20of%20Detroit%20FY2023-2024%20Adopted%20Budget%20and%20FYP%20w-links.pdf"
+          },
+          {
+            "year": 2025,
+            "value": 1474146820,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-04/FY%202025%20Adopted%20Budget%20-%20Section%20A%20-%20Web%20Version.pdf"
+          },
+          {
+            "year": 2026,
+            "value": 1587653161,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/FY2026%20Adopted%20Budget.pdf"
+          }
+        ]
+      },
+      {
+        "metric": "Total budgeted full-time-equivalent (FTE) city positions",
+        "unit": "FTE",
+        "points": [
+          {
+            "year": 2014,
+            "value": 9914,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-05/city_of_detroit_fy_2015-17_triennial_budget.pdf"
+          },
+          {
+            "year": 2020,
+            "value": 10259,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf"
+          },
+          {
+            "year": 2021,
+            "value": 10354,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 10324,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf"
+          },
+          {
+            "year": 2023,
+            "value": 10512.85,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/City%20of%20Detroit%20FY2023-2024%20Adopted%20Budget%20and%20FYP%20w-links.pdf"
+          },
+          {
+            "year": 2024,
+            "value": 10801.35,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/City%20of%20Detroit%20FY2023-2024%20Adopted%20Budget%20and%20FYP%20w-links.pdf"
+          },
+          {
+            "year": 2025,
+            "value": 11146.2,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-04/FY%202025%20Adopted%20Budget%20-%20Section%20A%20-%20Web%20Version.pdf"
+          },
+          {
+            "year": 2026,
+            "value": 11396,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/FY2026%20Adopted%20Budget.pdf"
+          }
+        ]
+      },
+      {
+        "metric": "Detroit Police Department budget",
+        "unit": "dollars",
+        "points": [
+          {
+            "year": 2015,
+            "value": 289904518,
+            "source_url": "https://www.michigan.gov/treasury/-/media/Project/Websites/treasury/Cities/Detroit/Detroit_EM_Budget_20152016.pdf?rev=457105bdb49d4e2abf0498caccee8504&hash=9F2674673137795349149471478279B3"
+          },
+          {
+            "year": 2016,
+            "value": 315562722,
+            "source_url": "https://www.michigan.gov/treasury/-/media/Project/Websites/treasury/Cities/Detroit/Detroit_EM_Budget_20152016.pdf?rev=457105bdb49d4e2abf0498caccee8504&hash=9F2674673137795349149471478279B3"
+          },
+          {
+            "year": 2020,
+            "value": 330015742,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/FY_20_Adopted_Budget_FINAL_7_11_19.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 341000978,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf"
+          },
+          {
+            "year": 2023,
+            "value": 366800000,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/City%20of%20Detroit%20FY2023-2024%20Adopted%20Budget%20and%20FYP%20w-links.pdf"
+          },
+          {
+            "year": 2024,
+            "value": 388831178,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-03/Police%20FY2025%20budget%20daily.pdf"
+          },
+          {
+            "year": 2025,
+            "value": 441850719,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-03/Police%20FY%202026%20budget%20daily%20report.pdf"
+          },
+          {
+            "year": 2026,
+            "value": 455410000,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/FY2026%20Adopted%20Budget.pdf"
+          }
+        ]
+      }
+    ],
+    "notes": "The findings do not provide a complete adopted FY2013\u2013FY2027 series. No adopted General Fund totals were found for FY2013, FY2015, FY2016, or FY2027. The FY2013 executive summary shows a recommended $1.1288 billion General Fund and 12,944 positions, and the FY2015\u2013FY2017 triennial shows recommended General Fund/position figures, but those documents label them recommended rather than adopted, so they are excluded. FY2027 sources are Mayor Sheffield\u2019s March 2026 proposal ($1.5 billion General Fund), not an adopted budget. FY2018 and FY2019 General Fund values are rounded as published ($1.077B and $1.07B). FY2020 and FY2021 amounts come from tables labeled \u201cAll Funds\u201d whose totals align with the General Fund; treat with caution. FTE values are all-funds FTE where specified; FY2014 is a budgeted-positions total from a personal-services table, not explicitly labeled FTE. No adopted all-funds FTE total was found for FY2013, FY2015\u2013FY2019, or FY2027. Detroit Police Department values are total departmental appropriations/all funds where stated; FY2023 is rounded to $366.8 million. The Michigan Treasury two-year budget\u2019s police figures for FY2015\u2013FY2016 ($289.9M/$315.6M) conflict with the triennial recommended police figures ($262.4M/$278.3M); the two-year budget figures are used as the budget-year values. FY2026 DPD is the adopted table\u2019s rounded $455.41 million; the Mayor\u2019s daily report gave $455,406,061."
+  },
+  "sources": [
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-12/Budget%20in%20Brief%20-%20Final%20-%2010%2024%2018%20%281%29.pdf",
+      "title": "CITY OF DETROIT",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/FY_20_Adopted_Budget_FINAL_7_11_19.pdf",
+      "title": "FY2019-2020 Adopted Budget",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/FY2026%20Adopted%20Budget.pdf",
+      "title": "ADOPTED BUDGET",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-05/city_of_detroit_fy_2015-17_triennial_budget.pdf",
+      "title": "TRIENNIAL EXECUTIVE BUDGET - City of Detroit",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-03/Police%20FY%202026%20budget%20daily%20report.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-03/Police%20FY%202026%20budget%20daily%20report.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf",
+      "title": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/City%20of%20Detroit%20FY2023-2024%20Adopted%20Budget%20and%20FYP%20w-links.pdf",
+      "title": "[PDF] FOUR-YEAR FINANCIAL PLAN - City of Detroit",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-03/Police%20FY2025%20budget%20daily.pdf",
+      "title": "Letterhead Paper",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://www.cbsnews.com/amp/detroit/news/detroit-mayor-mary-sheffield-unveils-proposed-2027-fiscal-year-budget",
+      "title": "Detroit Mayor Mary Sheffield unveils proposed 2027 fiscal year budget - CBS Detroit",
+      "favicon": "https://www.cbsnews.com/fly/bundles/cbsnewscore/icons/icon.svg"
+    },
+    {
+      "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/03/09/sheffield-proposes-boosting-living-wages-ddot-senior-services/89063844007",
+      "title": "Sheffield proposes boosting living wages, DDOT, senior services",
+      "favicon": "https://www.gannett-cdn.com/sites/freep/images/favicon.png"
+    },
+    {
+      "url": "https://www.michigan.gov/treasury/-/media/Project/Websites/treasury/Cities/Detroit/Detroit_EM_Budget_20152016.pdf?rev=457105bdb49d4e2abf0498caccee8504&hash=9F2674673137795349149471478279B3",
+      "title": "Table of Contents",
+      "favicon": "https://www.michigan.gov/recsearch/-/media/Project/Websites/shared/Browser-Icon/favicon.ico?rev=2e0c4e282d1f41d7add652b27b58dd38&extension=webp&hash=B2B490DFD2923B4BBD5EA646E203BF15"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/Section%20A%20Overview.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/Section%20A%20Overview.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-04/FY%202025%20Adopted%20Budget%20-%20Section%20A%20-%20Web%20Version.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-04/FY%202025%20Adopted%20Budget%20-%20Section%20A%20-%20Web%20Version.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T19:02:56.450736+00:00",
+  "response_time": 196.02,
+  "request_id": "91fddcf9-038e-49c0-867d-95541c09ec52"
+}

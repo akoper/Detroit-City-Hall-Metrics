@@ -1,0 +1,202 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Residential demolitions completed by the city / Detroit Land Bank Authority",
+        "unit": "demolitions",
+        "points": [
+          {
+            "year": 2009,
+            "value": 217,
+            "source_url": "https://hip.datadrivendetroit.org/documents/16/Exploring_the_impact_of_9398_demolitions_on_neighborhood-level_crime_in_Detroit.pdf"
+          },
+          {
+            "year": 2010,
+            "value": 1300,
+            "source_url": "https://hip.datadrivendetroit.org/documents/16/Exploring_the_impact_of_9398_demolitions_on_neighborhood-level_crime_in_Detroit.pdf"
+          },
+          {
+            "year": 2014,
+            "value": 3739,
+            "source_url": "https://hip.datadrivendetroit.org/documents/16/Exploring_the_impact_of_9398_demolitions_on_neighborhood-level_crime_in_Detroit.pdf"
+          },
+          {
+            "year": 2015,
+            "value": 4000,
+            "source_url": "https://www.youtube.com/watch?v=sjo4DdjMVK0"
+          },
+          {
+            "year": 2016,
+            "value": 3200,
+            "source_url": "https://www.youtube.com/watch?v=sjo4DdjMVK0"
+          },
+          {
+            "year": 2026,
+            "value": 281,
+            "source_url": "https://transparent.city/c/detroit/metrics/detroit_residential_units_demolished"
+          }
+        ]
+      },
+      {
+        "metric": "Vacant housing units as a percent of all housing units (Census ACS)",
+        "unit": "percent",
+        "points": [
+          {
+            "year": 2013,
+            "value": 30.7,
+            "source_url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2013.B25004"
+          },
+          {
+            "year": 2014,
+            "value": 31.1,
+            "source_url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2014.B25004"
+          },
+          {
+            "year": 2019,
+            "value": 26,
+            "source_url": "https://crcmich.org/examining-detroits-vacancy-rate-drop"
+          },
+          {
+            "year": 2020,
+            "value": 20,
+            "source_url": "https://crcmich.org/examining-detroits-vacancy-rate-drop"
+          },
+          {
+            "year": 2024,
+            "value": 22,
+            "source_url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2024.B25004"
+          }
+        ]
+      },
+      {
+        "metric": "Residential property tax foreclosures by Wayne County within Detroit",
+        "unit": "properties",
+        "points": [
+          {
+            "year": 2015,
+            "value": 25000,
+            "source_url": "https://www.michiganradio.org/post/detroit-tax-foreclosures-fall-third-straight-year"
+          },
+          {
+            "year": 2018,
+            "value": 4676,
+            "source_url": "https://www.michiganradio.org/post/detroit-tax-foreclosures-fall-third-straight-year"
+          },
+          {
+            "year": 2019,
+            "value": 3448,
+            "source_url": "https://quiettitle.com/wayne-county-tax-sale-information"
+          }
+        ]
+      },
+      {
+        "metric": "Homeownership rate",
+        "unit": "percent",
+        "points": [
+          {
+            "year": 2013,
+            "value": 49.9,
+            "source_url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2013.B25003"
+          },
+          {
+            "year": 2014,
+            "value": 46.3,
+            "source_url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2014.B25003"
+          },
+          {
+            "year": 2024,
+            "value": 51,
+            "source_url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2024.B25003"
+          }
+        ]
+      }
+    ],
+    "notes": "Demolitions: city open-data coverage begins in 2014, and no 2005-2008 values were found. The 2009 and 2010 figures come from a research paper (2010 is described as \"nearly 1,300\"). The 2014 figure of 3,739 conflicts with another source reporting 3,560 structures demolished by the end of 2014. The 2015 and 2016 figures are rounded transcript figures (\"4,000\" and \"3,200\"). Multi-year totals of 18,701 demolitions in 2014-2020 and 8,277 in 2021-2025 are not allocated by year. The 2026 value is Jan 1-Sep 1 year-to-date only, not a full year; the same period in 2025 was about 1,100.\\n\\nVacancy: 2013, 2014, and 2024 rates were computed from ACS 1-year tables as B25004 total vacant units divided by (B25003 total occupied units + B25004 total vacant units). 2019 (26%) and 2020 (\"almost one in every five,\" treated as about 20%) come from the Citizens Research Council. The findings do not provide the needed denominator for 2015 or 2021-2023, so those years are omitted. 2024 is the latest year available in the findings.\\n\\nForeclosures: definitions vary. The 2015 value is \"nearly 25,000\" Detroit properties, with over 9,000 occupied properties; the 2018 value is a preliminary 4,676, while the Detroit Free Press reported 4,709 at risk; the 2019 value is 3,448 Detroit properties out of 3,960 countywide. Other years were not found. A 2020 foreclosure moratorium and suspended auction mean 2020 has no comparable annual value. Auction listings are not treated as equivalent to foreclosure counts.\\n\\nHomeownership: computed as ACS B25003 owner-occupied units divided by total occupied units. Only 2013, 2014, and 2024 were available in the findings; other years were not found."
+  },
+  "sources": [
+    {
+      "url": "https://www.metrotimes.com?p=280300",
+      "title": "Detroit demolished 27,000 abandoned homes under Duggan as Land Bank inventory dwindles - Detroit Metro Times",
+      "favicon": "https://www.metrotimes.com/wp-content/uploads/2025/07/cropped-favicon-32x32.png"
+    },
+    {
+      "url": "https://www.michiganradio.org/post/detroit-tax-foreclosures-fall-third-straight-year",
+      "title": "Detroit tax foreclosures fall for third straight year",
+      "favicon": "https://www.michiganpublic.org/favicon-32x32.png"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=sjo4DdjMVK0",
+      "title": "Large-scale demolition: How Detroit is clearing 16,000 blighted structures",
+      "favicon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+    },
+    {
+      "url": "https://hip.datadrivendetroit.org/documents/16/Exploring_the_impact_of_9398_demolitions_on_neighborhood-level_crime_in_Detroit.pdf",
+      "title": "https://hip.datadrivendetroit.org/documents/16/Exploring_the_impact_of_9398_demolitions_on_neighborhood-level_crime_in_Detroit.pdf",
+      "favicon": "https://hip.datadrivendetroit.org/static/img/icons/favicon.ico"
+    },
+    {
+      "url": "https://www.cjcj.org/media/import/documents/enhancing_community_safety_through_urban_demolition.pdf",
+      "title": "Microsoft Word - enhancing_community_safety_through_urban_demolition.docx",
+      "favicon": "https://www.cjcj.org/dist/assets/favicon/favicon-32x32.png"
+    },
+    {
+      "url": "https://transparent.city/c/detroit/metrics/detroit_residential_units_demolished",
+      "title": "\ud83c\udfe0\ud83d\udd28 Residential Units Demolished in 2026 | Citywide | Detroit, Michigan \u2013 Transparent.city",
+      "favicon": "https://transparent.city/favicon.svg"
+    },
+    {
+      "url": "https://www.freep.com/story/news/local/michigan/detroit/2018/07/13/detroit-home-tax-foreclosure/782208002",
+      "title": "Detroit home tax foreclosures: Why they've dropped dramatically",
+      "favicon": "https://www.gannett-cdn.com/sites/freep/images/favicon.png"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-03/03.2022%20Resolution%20for%20WCTO%20to%20Extend%202021%20%20Moratorium%20on%20Property%20Tax%20Forclosures.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-03/03.2022%20Resolution%20for%20WCTO%20to%20Extend%202021%20%20Moratorium%20on%20Property%20Tax%20Forclosures.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://quiettitle.com/wayne-county-tax-sale-information",
+      "title": "Wayne County Tax Sale Information | QuietTitle.com",
+      "favicon": "https://quiettitle.com/wp-content/uploads/2017/10/michgan-quite-title-lawyer-favicon.png"
+    },
+    {
+      "url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2024.B25003",
+      "title": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2024.B25003",
+      "favicon": null
+    },
+    {
+      "url": "https://crcmich.org/examining-detroits-vacancy-rate-drop",
+      "title": "Examining Detroit\u2019s Vacancy Rate Drop - Citizens Research Council of Michigan",
+      "favicon": "https://crcmich.org/favicon-32x32.png"
+    },
+    {
+      "url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2024.B25004",
+      "title": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2024.B25004",
+      "favicon": null
+    },
+    {
+      "url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2013.B25004",
+      "title": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2013.B25004",
+      "favicon": null
+    },
+    {
+      "url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2014.B25003",
+      "title": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2014.B25003",
+      "favicon": null
+    },
+    {
+      "url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2014.B25004",
+      "title": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2014.B25004",
+      "favicon": null
+    },
+    {
+      "url": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2013.B25003",
+      "title": "https://data.census.gov/api/access/data/table?g=160XX00US2622000&id=ACSDT1Y2013.B25003",
+      "favicon": null
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T18:58:50.319152+00:00",
+  "response_time": 148.19,
+  "request_id": "48dcfdfe-e85d-4437-adb8-930206537403"
+}

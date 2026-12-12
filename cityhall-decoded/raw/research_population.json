@@ -1,0 +1,119 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Detroit city, Michigan population estimate (July 1, vintage estimates; decennial counts for 2010 and 2020)",
+        "unit": "people",
+        "points": [
+          {
+            "year": 2010,
+            "value": 713777,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2011,
+            "value": 705202,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2012,
+            "value": 700289,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2013,
+            "value": 691986,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2014,
+            "value": 682746,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2015,
+            "value": 679562,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2016,
+            "value": 677379,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2017,
+            "value": 675031,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2018,
+            "value": 673658,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2019,
+            "value": 670442,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv"
+          },
+          {
+            "year": 2020,
+            "value": 639111,
+            "source_url": "https://www.census.gov/quickfacts/fact/table/detroitcitymichigan/PST120221"
+          },
+          {
+            "year": 2021,
+            "value": 635046,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv"
+          },
+          {
+            "year": 2022,
+            "value": 634219,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv"
+          },
+          {
+            "year": 2023,
+            "value": 637452,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv"
+          },
+          {
+            "year": 2024,
+            "value": 644035,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv"
+          },
+          {
+            "year": 2025,
+            "value": 649095,
+            "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv"
+          }
+        ]
+      }
+    ],
+    "notes": "Caveats: (1) No vintage population estimate was found for 2005-2009, so those years are omitted. (2) 2010 uses the decennial census count (713,777, also confirmed by the Census Bureau's 2010 Census release for Michigan); 2020 uses the decennial census count of 639,111 per QuickFacts. (3) Vintage 2020's July 1, 2020 estimate (665,369) and vintage 2025's July 1, 2020 estimate (638,419), plus the V2025 estimates base of 639,534, differ from the 2020 decennial count because of the vintage methodology change/discontinuity between the 2010- and 2020-based estimate series; values before 2020 come from the 2010-based (V2020) series and 2021+ from the 2020-based (V2025) series, so the series is not perfectly continuous across 2020-2021."
+  },
+  "sources": [
+    {
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv",
+      "title": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_26.csv",
+      "favicon": null
+    },
+    {
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv",
+      "title": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_26.csv",
+      "favicon": null
+    },
+    {
+      "url": "https://www.census.gov/quickfacts/fact/table/detroitcitymichigan/PST120221",
+      "title": "U.S. Census Bureau QuickFacts: Detroit city, Michigan",
+      "favicon": "https://www.census.gov/etc.clientlibs/census/clientlibs/common-site/resources/icons/favicon.ico"
+    },
+    {
+      "url": "https://www.census.gov/newsroom/releases/archives/2010_census/cb11-cn106.html",
+      "title": "U.S. Census Bureau Delivers Michigan's 2010 Census Population Totals, Including First Look at Race and Hispanic Origin Data for Legislative Redistricting - 2010 Census - Newsroom - U.S. Census Bureau",
+      "favicon": "https://www.census.gov/etc.clientlibs/census/clientlibs/common-site/resources/icons/favicon.ico"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T18:58:50.317874+00:00",
+  "response_time": 150.09,
+  "request_id": "768b2816-6996-44ca-8b3f-09b398dd17df"
+}

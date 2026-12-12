@@ -1,0 +1,267 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Total all-funds budget",
+        "unit": "dollars",
+        "points": [
+          {
+            "year": 2006,
+            "value": 2821008281,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2007,
+            "value": 3681507722,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2008,
+            "value": 3112141866,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2009,
+            "value": 3128637878,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2010,
+            "value": 3670314796,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2011,
+            "value": 2910303305,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2012,
+            "value": 3117231034,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2018,
+            "value": 1929200206,
+            "source_url": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf"
+          },
+          {
+            "year": 2019,
+            "value": 2100000000,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-12/Budget%20in%20Brief%20-%20Final%20-%2010%2024%2018%20%281%29.pdf"
+          },
+          {
+            "year": 2021,
+            "value": 2186773181,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 2338471608,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-03/FY22-25FourYearFinancialPlanSectionAOverview.pdf"
+          },
+          {
+            "year": 2023,
+            "value": 2248361580,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-03/FY22-25FourYearFinancialPlanSectionAOverview.pdf"
+          },
+          {
+            "year": 2026,
+            "value": null,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/FY2026%20Adopted%20Budget.pdf"
+          }
+        ]
+      },
+      {
+        "metric": "General Fund budget",
+        "unit": "dollars",
+        "points": [
+          {
+            "year": 2011,
+            "value": 1305940256,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2010-2011_Executive_Budget_Summary/EBS_2010-11_Section%20B_Summary%20All%20Funds_stamped.pdf"
+          },
+          {
+            "year": 2018,
+            "value": 1077000000,
+            "source_url": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf"
+          },
+          {
+            "year": 2019,
+            "value": 1070000000,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-12/Budget%20in%20Brief%20-%20Final%20-%2010%2024%2018%20%281%29.pdf"
+          },
+          {
+            "year": 2021,
+            "value": 1023976879,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 1138413354,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-03/FY22-25FourYearFinancialPlanSectionAOverview.pdf"
+          },
+          {
+            "year": 2023,
+            "value": 1045976515,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-03/FY22-25FourYearFinancialPlanSectionAOverview.pdf"
+          }
+        ]
+      },
+      {
+        "metric": "Budgeted police department (DPD) appropriation",
+        "unit": "dollars",
+        "points": [
+          {
+            "year": 2011,
+            "value": 421933222,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2010-2011_Executive_Budget_Summary/EBS_2010-11_Section%20B_Summary%20All%20Funds_stamped.pdf"
+          },
+          {
+            "year": 2012,
+            "value": 423179066,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 341000978,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf"
+          },
+          {
+            "year": 2025,
+            "value": 441675719,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-03/Police%20FY2025%20budget%20daily.pdf"
+          },
+          {
+            "year": 2026,
+            "value": 455406061,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-03/Police%20FY%202026%20budget%20daily%20report.pdf"
+          }
+        ]
+      },
+      {
+        "metric": "Total budgeted city employees (full-time positions)",
+        "unit": "positions",
+        "points": [
+          {
+            "year": 2006,
+            "value": 15751,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2010-2011_Executive_Budget_Summary/EBS_2010-11_Section%20B_Summary%20All%20Funds_stamped.pdf"
+          },
+          {
+            "year": 2007,
+            "value": 15094,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2008,
+            "value": 15276,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2009,
+            "value": 15326,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2010,
+            "value": 14539,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2011,
+            "value": 13136,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2012,
+            "value": 12944,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf"
+          },
+          {
+            "year": 2018,
+            "value": null,
+            "source_url": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf"
+          },
+          {
+            "year": 2019,
+            "value": null,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-12/Budget%20in%20Brief%20-%20Final%20-%2010%2024%2018%20%281%29.pdf"
+          },
+          {
+            "year": 2021,
+            "value": 10354,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/BiBTemplateFINALv5links.pdf"
+          },
+          {
+            "year": 2022,
+            "value": 10320,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-03/FY22-25FourYearFinancialPlanSectionAOverview.pdf"
+          }
+        ]
+      }
+    ],
+    "notes": "The findings do not provide complete FY2006-FY2027 coverage for all four requested metrics. FY2006-FY2012 all-funds totals and total positions are supported by the 2010-11 and 2011-12 executive/adopted summary history tables, but General Fund totals and DPD appropriations were not found for most of FY2006-FY2010. Later years are only partially covered in the findings: FY2018 and FY2019 are supported by Budget in Brief documents for all-funds and General Fund totals, but those excerpts do not include a single stated citywide total FTE count in the findings excerpt. FY2021-FY2023 are supported for all-funds, General Fund, and citywide positions by four-year plan overviews; however DPD appropriations were only directly found for FY2022. FY2025 and FY2026 DPD appropriations were found in police budget daily reports. The FY2026 adopted budget excerpt provided in the findings shows DPD General Fund and some departmental detail, but no citywide all-funds total, no citywide General Fund total, and no citywide total positions figure in the excerpt. No FY2024 or FY2027 citywide all-funds, General Fund, or total city employee adopted-budget values were found in the provided findings, though FY2027 appears as a forecast in police and city financial plan materials rather than as an adopted budget. Source labels sometimes say executive budget summary or financial plan; values were used only where the findings explicitly showed the requested figure. Where the excerpt only stated rounded values like '$2.1B' or '$1B', those rounded values are recorded as 2100000000 and 1070000000. The schema requires numeric values; unsupported years are omitted rather than guessed."
+  },
+  "sources": [
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2024-03/Police%20FY2025%20budget%20daily.pdf",
+      "title": "Letterhead Paper",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-03/Police%20FY%202026%20budget%20daily%20report.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-03/Police%20FY%202026%20budget%20daily%20report.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2011-2012_Executive_Budget_Summary/EBS_Section%20B%20Summary%20All%20Funds_2011_2012_stamped.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/budget/2010-2011_Executive_Budget_Summary/EBS_2010-11_Section%20B_Summary%20All%20Funds_stamped.pdf",
+      "title": "summary - all funds",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/FY2026%20Adopted%20Budget.pdf",
+      "title": "ADOPTED BUDGET - City of Detroit",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2018-12/Budget%20in%20Brief%20-%20Final%20-%2010%2024%2018%20%281%29.pdf",
+      "title": "CITY OF DETROIT",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-03/FY22-25FourYearFinancialPlanSectionAOverview.pdf",
+      "title": "CITY OF DETROIT",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/financial-reports/BiBTemplateFINALv5links.pdf",
+      "title": "[PDF] City of Detroit Budget in Brief",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-06/1%20-%20FY%202021-24%20Four-Year%20Financial%20Plan%20-%20Section%20A%20Overview%20-%20Adopted_1.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-07/FY22%20Adopted%20Budget.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf",
+      "title": "https://detroitmi.gov/Portals/0/docs/budgetdept/Budget%20in%20Brief%20-%20FINAL.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T18:58:50.334881+00:00",
+  "response_time": 127.82,
+  "request_id": "27d7b208-c53d-459e-b865-12a685d9623f"
+}

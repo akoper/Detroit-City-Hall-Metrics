@@ -1,0 +1,213 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Mayor of Detroit",
+        "unit": "year (start year = year; value = end year)",
+        "points": [
+          {
+            "year": 2002,
+            "value": 2008,
+            "source_url": "Kwame Kilpatrick | 2002-01-01 to 2008-09-18 | https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit"
+          },
+          {
+            "year": 2008,
+            "value": 2009,
+            "source_url": "Kenneth Cockrel Jr. | 2008-09-18 to 2009-05-11 | https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit"
+          },
+          {
+            "year": 2009,
+            "value": 2013,
+            "source_url": "Dave Bing | 2009-05-11 to 2013-12-31 | https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit"
+          },
+          {
+            "year": 2014,
+            "value": 2025,
+            "source_url": "Mike Duggan | 2014-01-01 to 2025-12-31 | https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit"
+          },
+          {
+            "year": 2026,
+            "value": 2026,
+            "source_url": "Mary Sheffield | 2026-01-01 to present (still serving as of 2026-12-12) | https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit"
+          }
+        ]
+      },
+      {
+        "metric": "Emergency Financial Manager of Detroit (state-appointed)",
+        "unit": "year (start year = year; value = end year)",
+        "points": [
+          {
+            "year": 2013,
+            "value": 2014,
+            "source_url": "Kevyn Orr | appointed 2013-03-14, began term 2013-03-25, resignation accepted / control returned 2014-12-10 | https://en.wikipedia.org/wiki/Kevyn_Orr"
+          }
+        ]
+      },
+      {
+        "metric": "Detroit Chapter 9 bankruptcy (filing to exit)",
+        "unit": "year (start year = year; value = end year)",
+        "points": [
+          {
+            "year": 2013,
+            "value": 2014,
+            "source_url": "Detroit bankruptcy filing | filed 2013-07-18 to exit announced 2014-12-10 (plan approved 2014-11-07) | https://en.wikipedia.org/wiki/Kevyn_Orr"
+          }
+        ]
+      },
+      {
+        "metric": "Detroit Police Chief",
+        "unit": "year (start year = year; value = end year)",
+        "points": [
+          {
+            "year": 2001,
+            "value": 2002,
+            "source_url": "Charles Wilson (34th) | 2001-07-15 to 2002 (exact end date not specified in the findings) | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2002,
+            "value": 2003,
+            "source_url": "Jerry Oliver (35th) | start 2002 (exact date not specified in the findings) to 2003-10-31 | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2003,
+            "value": 2008,
+            "source_url": "Ella Bully-Cummings (36th) | 2003-11-03 to 2008-09 (exact end date not specified in the findings; acting chief 2003-2004) | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2008,
+            "value": 2009,
+            "source_url": "James Barren (37th) | 2008-09 (exact start date not specified in the findings) to 2009-07-04 | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2009,
+            "value": 2010,
+            "source_url": "Warren Evans (38th) | 2009-07-06 to 2010-06-21 | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2010,
+            "value": 2012,
+            "source_url": "Ralph Godbee (39th) | 2010-06-21 to 2012-10-09 (interim 2010-06-21 to 2010-09-21; suspended 2012-10-03) | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2012,
+            "value": 2013,
+            "source_url": "Chester Logan (interim) | 2012-10-09 to 2013-07-01 | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2013,
+            "value": 2021,
+            "source_url": "James Craig (40th) | 2013-07-01 to 2021-06-01 | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2021,
+            "value": 2024,
+            "source_url": "James E. White (41st) | 2021-06-01 to 2024-11-10 (interim 2021-06-01 to 2021-09-21) | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          },
+          {
+            "year": 2024,
+            "value": 2026,
+            "source_url": "Todd Bettison (42nd) | 2024-11-11 to present (still serving as of 2026-12-12; interim 2024-11-11 to 2025-02-18) | https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department"
+          }
+        ]
+      },
+      {
+        "metric": "Detroit City Council President",
+        "unit": "year (start year = year; value = end year)",
+        "points": [
+          {
+            "year": 2001,
+            "value": 2005,
+            "source_url": "Maryann Mahaffey | 2001 (exact start date not specified in the findings) to 2005-12-31 (retired at end of 2005) | https://en.wikipedia.org/wiki/Maryann_Mahaffey"
+          },
+          {
+            "year": 2005,
+            "value": 2008,
+            "source_url": "Kenneth Cockrel Jr. | elected council president 2005 (exact start date not specified in the findings) to 2008-09-18 (became mayor) | https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit"
+          },
+          {
+            "year": 2010,
+            "value": 2013,
+            "source_url": "Charles Pugh | 2010 (exact start date not specified in the findings) to 2013-07-08/2013-07-09 (stripped of duties; seat declared vacant 2013-07-08, successor selected 2013-07-09) | https://www.michiganpublic.org/politics-government/2013-07-09/detroit-city-council-elects-new-leaders"
+          },
+          {
+            "year": 2013,
+            "value": 2015,
+            "source_url": "Saunteel Jenkins | elected council president 2013-07-09 to 2015 (exact end date not specified in the findings; replaced by council vote in 2015) | https://www.michiganpublic.org/politics-government/2013-07-09/detroit-city-council-elects-new-leaders"
+          },
+          {
+            "year": 2015,
+            "value": 2021,
+            "source_url": "Brenda Jones | 2015 (council vote; exact date not specified in the findings) to 2021 (did not seek reelection in 2021; exact end date not specified) | https://en.wikipedia.org/wiki/Brenda_Jones_(politician)"
+          },
+          {
+            "year": 2022,
+            "value": 2026,
+            "source_url": "Mary Sheffield | 2022 (exact start date not specified in the findings) to 2026-01-01 (sworn in as mayor; Tate appointed 2026-01-05) | https://en.wikipedia.org/wiki/Mary_Sheffield"
+          },
+          {
+            "year": 2026,
+            "value": 2026,
+            "source_url": "James Tate | 2026-01-05 to present (still serving as of 2026-12-12) | https://www.freep.com/story/news/local/michigan/detroit/2026/01/05/james-tate-coleman-young-detroit-city-council-president/88029320007"
+          }
+        ]
+      }
+    ],
+    "notes": "Series encoding follows the brief: year = start year, value = end year, 2026 = still serving (verified current officeholders as of Dec 2026: Mayor Mary Sheffield, Emergency Manager none \u2014 Kevyn Orr left in 2014, Police Chief Todd Bettison, Council President James Tate).\n\nConflicts/ambiguities in the findings:\n- Kevyn Orr: appointment announced 2013-03-14 under PA 72, but he \"began his expected 18-month term\" on 2013-03-25; both dates are reported.\n- Police chiefs table is garbled: Jerry Oliver's start date is not cleanly readable (the row shows \"October 31, 2003\" and \"2003\" next to his name), so only his end date 2003-10-31 is reliable; Charles Wilson's end date is given only as \"2002\"; Ella Bully-Cummings' and James Barren's months are given without days.\n- Charles Wilson (chief from 2001-07-15) is included only because his tenure extended into 2002, per the \"since 2002\" scope.\n- Council presidency: Mahaffey is documented as president 2001\u20132005 and she concluded service 2005-12-31; Cockrel is described as \"elected council president in 2005\" without an exact start date. The Detroit City Council membership table is fragmentary (e.g., Brenda Jones appears under 2014 with \"Council President\", George Cushingberry Jr. under 2014), so the exact handover dates between Saunteel Jenkins (2015 vote) and Brenda Jones, and between Jones and Mary Sheffield (2022), are not specified in the findings.\n- Charles Pugh: sources give his seat as declared vacant 2013-07-08 and Jenkins selected president 2013-07-09; his presidency start (2010) is a year only.\n- Bankruptcy: filing 2013-07-18; plan confirmed/approved 2014-11-07; exit announced 2014-12-10 \u2014 the exit date used is 2014-12-10.\n- The findings do not give day-level dates for several entries; those points are marked accordingly in source_url rather than guessed."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kevyn_Orr",
+      "title": "Kevyn Orr",
+      "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_chiefs_of_the_Detroit_Police_Department",
+      "title": "List of chiefs of the Detroit Police Department",
+      "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Detroit_City_Council",
+      "title": "Detroit City Council",
+      "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_mayors_of_Detroit",
+      "title": "List of mayors of Detroit",
+      "favicon": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mary_Sheffield",
+      "title": "Mary Sheffield",
+      "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/Portals/0/docs/City%20Clerk/2005%20Council.pdf",
+      "title": "CITY OF DETROIT",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maryann_Mahaffey",
+      "title": "Maryann Mahaffey",
+      "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    },
+    {
+      "url": "https://www.michiganpublic.org/politics-government/2013-07-09/detroit-city-council-elects-new-leaders",
+      "title": "Detroit City Council elects new leaders",
+      "favicon": "https://www.michiganpublic.org/favicon-32x32.png"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brenda_Jones_(politician)",
+      "title": "Brenda Jones (politician)",
+      "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+    },
+    {
+      "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/01/05/james-tate-coleman-young-detroit-city-council-president/88029320007",
+      "title": "James Tate, Coleman Young II appointed to City Council top roles",
+      "favicon": "https://www.gannett-cdn.com/sites/freep/images/favicon.png"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T18:58:50.338131+00:00",
+  "response_time": 55.1,
+  "request_id": "5b88d4cd-d41b-47bc-b9f1-b97fe652b5cb"
+}

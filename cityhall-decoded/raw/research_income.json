@@ -1,0 +1,136 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Median household income",
+        "unit": "dollars",
+        "points": [
+          {
+            "year": 2010,
+            "value": 39840,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2011,
+            "value": 37935,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2011,
+            "value": 25193,
+            "source_url": "https://www.census.gov/newsroom/releases/archives/american_community_survey_acs/cb12-r18.html"
+          },
+          {
+            "year": 2012,
+            "value": 35948,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2013,
+            "value": 34584,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2014,
+            "value": 33720,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2015,
+            "value": 33235,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2016,
+            "value": 33429,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2017,
+            "value": 34714,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2018,
+            "value": 35887,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2019,
+            "value": 36936,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2021,
+            "value": 39125,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2022,
+            "value": 39319,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          },
+          {
+            "year": 2023,
+            "value": 39575,
+            "source_url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income"
+          }
+        ]
+      },
+      {
+        "metric": "Poverty rate (percent of people below poverty level)",
+        "unit": "percent",
+        "points": []
+      },
+      {
+        "metric": "Percent of residents 25+ with a bachelor's degree or higher",
+        "unit": "percent",
+        "points": [
+          {
+            "year": 2024,
+            "value": 18.9,
+            "source_url": "https://censusreporter.org/profiles/16000US2622000-detroit-mi"
+          }
+        ]
+      },
+      {
+        "metric": "Median home value",
+        "unit": "dollars",
+        "points": []
+      },
+      {
+        "metric": "Percent of people without health insurance",
+        "unit": "percent",
+        "points": [
+          {
+            "year": 2011,
+            "value": 19.6,
+            "source_url": "https://www.census.gov/newsroom/releases/archives/american_community_survey_acs/cb12-r18.html"
+          }
+        ]
+      }
+    ],
+    "notes": "The findings cover only a small part of the requested 2005-2024 ACS 1-year series. Median household income values were found for 2010-2023 on Neilsberg, but that page does not document its ACS vintage/methodology or state whether the figures are nominal or inflation-adjusted. It lists 2011 as $37,935, while the Census Bureau news release explicitly reports $25,193 for Detroit in 2011; both conflicting 2011 values are included. Neilsberg also lists a 2020 value ($38,344), but because the brief states there is no standard 2020 ACS 1-year release and the source does not document its vintage, it is omitted from the series. No 2005-2009 or 2024 median household income values were found. No poverty-rate or median-home-value values were found in the provided findings, so those series are empty. The only education value found is 18.9% for 2024 from Census Reporter's ACS 2024 1-year profile; the excerpt labels it \"Bachelor's degree or higher\" under educational attainment but does not explicitly restate the 25+ universe. The only health-insurance value found is 19.6% for 2011 from the Census Bureau release. Empty points mean not found, not zero."
+  },
+  "sources": [
+    {
+      "url": "https://www.neilsberg.com/insights/detroit-mi-median-household-income",
+      "title": "Detroit, MI Median Household Income - 2025 Update | Neilsberg",
+      "favicon": "https://www.neilsberg.com/favicon.ico"
+    },
+    {
+      "url": "https://www.census.gov/newsroom/releases/archives/american_community_survey_acs/cb12-r18.html",
+      "title": "Detroit Household Income at $25,193 in 2011, American Community Survey Shows - American Community Survey (ACS) - Newsroom - U.S. Census Bureau",
+      "favicon": "https://www.census.gov/etc.clientlibs/census/clientlibs/common-site/resources/icons/favicon.ico"
+    },
+    {
+      "url": "https://censusreporter.org/profiles/16000US2622000-detroit-mi",
+      "title": "Detroit, MI - Profile data - Census Reporter",
+      "favicon": "http://censusreporter.org/static/img/icons/favicon.144e71f0d3b3.ico"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T18:58:50.320290+00:00",
+  "response_time": 105.47,
+  "request_id": "fd213a61-dd4e-4e80-8d97-428a9e10b25b"
+}

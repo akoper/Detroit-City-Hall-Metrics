@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City Hall Decoded · Detroit</title>
+  <meta name="description" content="Twenty years of Detroit quality-of-life data, lined up against who was in charge.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="viz-root">
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div>
+          <p class="eyebrow">City Hall Decoded · Detroit</p>
+          <h1>Are Detroit's leaders moving the numbers that matter?</h1>
+          <p class="lede">Twenty years of public data on safety, jobs, housing, schools and health, lined up
+            against who held office. Leaders control the budget and the city workforce. These are the outcomes
+            residents get for it.</p>
+          <div id="overview" class="brief overview" hidden></div>
+        </div>
+        <button id="theme-toggle" class="ghost-btn" type="button" aria-label="Toggle dark mode">Dark mode</button>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="now-h" class="block">
+        <h2 id="now-h">Who's accountable now</h2>
+        <div id="now" class="now-grid"></div>
+      </section>
+
+      <section aria-labelledby="card-h" class="block">
+        <h2 id="card-h">Report card by mayor</h2>
+        <p class="sub">Change in each metric from the year before a mayor took office to their last full year.
+          <span class="good-text">▲ Better</span> or <span class="bad-text">▼ Worse</span> for residents.</p>
+        <div class="table-wrap"><table id="scorecard" class="scorecard"></table></div>
+        <div id="mayor-briefs" class="brief-grid" hidden></div>
+      </section>
+
+      <div class="filters" role="toolbar" aria-label="Chart filters">
+        <label>Years
+          <select id="range">
+            <option value="2005">2005–today</option>
+            <option value="2014">Since 2014 (Duggan)</option>
+            <option value="2009">Since 2009 (Bing)</option>
+          </select>
+        </label>
+        <label>Shade terms of
+          <select id="shade">
+            <option value="mayor">Mayor</option>
+            <option value="police_chief">Police chief</option>
+            <option value="council_president">Council president</option>
+          </select>
+        </label>
+        <label>Show
+          <select id="tier">
+            <option value="all">All metrics</option>
+            <option value="primary">Primary metrics</option>
+            <option value="secondary">Secondary metrics</option>
+          </select>
+        </label>
+      </div>
+
+      <p id="pending" class="pending" hidden></p>
+      <div id="sections"></div>
+    </main>
+
+    <footer class="footer">
+      <p>Built with live public data: U.S. Census Bureau, Bureau of Labor Statistics, FBI Crime Data Explorer,
+        NAEP, Michigan Dept. of Health &amp; Human Services and Zillow, plus web sources found with Tavily
+        (each cited on its chart). Leadership dates from Wikipedia.</p>
+    </footer>
+    <div id="tooltip" class="tooltip" role="status" hidden></div>
+  </div>
+  <script src="data.js"></script>
+  <script src="briefings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

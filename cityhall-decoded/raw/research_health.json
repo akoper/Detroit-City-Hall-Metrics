@@ -1,0 +1,442 @@
+{
+  "content": {
+    "series": [
+      {
+        "metric": "Infant mortality rate, Detroit (per 1,000 live births)",
+        "unit": "deaths per 1,000 live births",
+        "points": [
+          {
+            "year": 2005,
+            "value": 16,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2006,
+            "value": 13.5,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2007,
+            "value": 14.8,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2008,
+            "value": 14.8,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2009,
+            "value": 14.8,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2010,
+            "value": 13.3,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2011,
+            "value": 12.6,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2012,
+            "value": 14.7,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2013,
+            "value": 13,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2014,
+            "value": 13.2,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2015,
+            "value": 14.4,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2016,
+            "value": 13.3,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2017,
+            "value": 14.2,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2018,
+            "value": 16.7,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2019,
+            "value": 11,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2020,
+            "value": 14.8,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2021,
+            "value": 15.4,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2022,
+            "value": 14,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2023,
+            "value": 12.2,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2024,
+            "value": 16.1,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          },
+          {
+            "year": 2025,
+            "value": 13.4,
+            "source_url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html"
+          }
+        ]
+      },
+      {
+        "metric": "Life expectancy at birth, Detroit (years)",
+        "unit": "years",
+        "points": [
+          {
+            "year": 2010,
+            "value": 72,
+            "source_url": "https://detroitfuturecity.com/dashboard/health"
+          },
+          {
+            "year": 2015,
+            "value": 72.2,
+            "source_url": "https://www.cityhealthdashboard.com/MI/Detroit/metric-detail?metricId=37"
+          },
+          {
+            "year": 2018,
+            "value": 73,
+            "source_url": "https://detroitfuturecity.com/dashboard/health"
+          },
+          {
+            "year": 2021,
+            "value": 69,
+            "source_url": "https://detroitfuturecity.com/dashboard/health"
+          },
+          {
+            "year": 2023,
+            "value": 70.5,
+            "source_url": "https://www.cityhealthdashboard.com/MI/Detroit/demographic-detail?metricId=64"
+          },
+          {
+            "year": 2024,
+            "value": 72,
+            "source_url": "https://www.cityhealthdashboard.com/MI/Detroit/metric-detail?metricId=64"
+          }
+        ]
+      },
+      {
+        "metric": "Detroit Fire Department / EMS emergency (Code 1) response time",
+        "unit": "minutes",
+        "points": [
+          {
+            "year": 2010,
+            "value": 20,
+            "source_url": "https://bridgemi.com/michigan-government/medical-calls-dominate-fire-run-stats"
+          },
+          {
+            "year": 2012,
+            "value": 22,
+            "source_url": "https://www.jems.com/ems-operations/ground-ambulance-operations/detroit-s-efforts-to-improve-ems-response-includes-dual-role-fire-ems"
+          },
+          {
+            "year": 2014,
+            "value": 13.47,
+            "source_url": "https://www.detroitnews.com/story/news/local/detroit-city/2025/05/28/detroit-wants-nurses-to-respond-to-minor-issues-instead-of-ambulances/83585257007"
+          },
+          {
+            "year": 2015,
+            "value": 10.3,
+            "source_url": "https://www.detroitnews.com/story/news/local/detroit-city/2025/05/28/detroit-wants-nurses-to-respond-to-minor-issues-instead-of-ambulances/83585257007"
+          },
+          {
+            "year": 2016,
+            "value": 8.72,
+            "source_url": "https://www.detroitnews.com/story/news/local/detroit-city/2025/05/28/detroit-wants-nurses-to-respond-to-minor-issues-instead-of-ambulances/83585257007"
+          },
+          {
+            "year": 2023,
+            "value": 7.83,
+            "source_url": "https://www.detroitnews.com/story/news/local/detroit-city/2025/05/28/detroit-wants-nurses-to-respond-to-minor-issues-instead-of-ambulances/83585257007"
+          },
+          {
+            "year": 2024,
+            "value": 7.37,
+            "source_url": "https://www.detroitnews.com/story/news/local/detroit-city/2025/05/28/detroit-wants-nurses-to-respond-to-minor-issues-instead-of-ambulances/83585257007"
+          }
+        ]
+      },
+      {
+        "metric": "Detroit Police average response time to Priority 1 calls",
+        "unit": "minutes",
+        "points": [
+          {
+            "year": 2013,
+            "value": 50,
+            "source_url": "https://bridgemi.com/urban-affairs/detroit-police-improve-response-times-not-all-neighborhoods-are-equal"
+          },
+          {
+            "year": 2014,
+            "value": 17,
+            "source_url": "http://corktownconnection.org/448-detroit-board-of-police-commissioners-2014-annual-report"
+          },
+          {
+            "year": 2015,
+            "value": 20,
+            "source_url": "https://bridgemi.com/urban-affairs/detroit-police-improve-response-times-not-all-neighborhoods-are-equal"
+          },
+          {
+            "year": 2017,
+            "value": 14.5,
+            "source_url": "https://bridgemi.com/urban-affairs/detroit-police-improve-response-times-not-all-neighborhoods-are-equal"
+          },
+          {
+            "year": 2018,
+            "value": 14.5,
+            "source_url": "https://bridgemi.com/urban-affairs/detroit-police-improve-response-times-not-all-neighborhoods-are-equal"
+          },
+          {
+            "year": 2019,
+            "value": 12,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-01/Annual%20Report_2019_LQ_Spread.pdf"
+          },
+          {
+            "year": 2020,
+            "value": 12.52,
+            "source_url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-02/2020-2021%20Community%20Budget%20Priorities%20Presentation.pdf"
+          },
+          {
+            "year": 2023,
+            "value": 12.58,
+            "source_url": "https://www.freep.com/story/news/local/michigan/detroit/2023/07/18/detroit-bankruptcy-anniversary/70364942007"
+          }
+        ]
+      }
+    ],
+    "notes": "CITY OF DETROIT ONLY; no Wayne County or Michigan values are included except where noted as context. Coverage differs sharply by metric, and several sources conflict.\n\n(1) INFANT MORTALITY. The full 2005-2025 run comes from MDHHS's single-year \"Infant Deaths, Detroit City Health Department\" trend table (deaths/live births/rate with 95% CIs): 2005 16.0, 2006 13.5, 2007 14.8, 2008 14.8, 2009 14.8, 2010 13.3, 2011 12.6, 2012 14.7, 2013 13.0, 2014 13.2, 2015 14.4, 2016 13.3, 2017 14.2, 2018 16.7, 2019 11.0, 2020 14.8, 2021 15.4, 2022 14.0, 2023 12.2, 2024 16.1, 2025 13.4. Revisions/conflicts: the MDHHS Infant Death Report 2020 table shows Detroit 2020 as 129 deaths / 8,810 births / 14.6, while the current trend table shows 130 / 8,806 / 14.8; the 2010 MDHHS annual report (Table 20, by year of death) shows 2005 as 15.9 (210/13,189) versus 16.0 (210/13,156) in the trend table. Detroit's 2022 Perinatal Epidemiology Report prints a bar chart of 2015-2020 rates (numbers extracted as 14.6, 11, 16.7, 14.2, 13.3, 14.4) but the year-to-value alignment is unreliable in the extract, and its text credits 16.7 to 2017, whereas MDHHS trend data, the Detroit News/Wayne Health article (16.7 in 2018 to 11 in 2019) and the underlying counts all place 16.7 in 2018 and 11.0 in 2019. The 2005-2025 series above follows the MDHHS counts. Note also that the Michigan state table for 2025 (Table 4) repeats Detroit 2025 = 13.4 (98 deaths / 7,304 births) and a 2021-2025 average of 14.2. Detroit Future City cites 14.6 per 1,000 for 2020 and 14 per 1,000 for 2022. Three-year and five-year moving averages exist in the same MDHHS sources but are not single-year values and were excluded.\n\n(2) LIFE EXPECTANCY. Only sparse, intermittently-spaced city-level estimates were found; there is no continuous 2005-2025 series. Detroit Future City (using MIDHHS/CDC NVSS) gives 72 years (2010), 73 (2018) and 69 (2021), and separately states 69 years as of 2021 (four years below Wayne County, seven below state/national 76). City Health Dashboard gives 72.2 years for 2015 (census-tract/neighborhood-level metric) and 70.5 years in 2023 (city-level, demographic detail). For 2024 the City Health Dashboard city-level page states 72 years, while a City of Detroit \"Chronic Conditions\" strategic-issue document states life expectancy for Detroit in 2024 was 69 years (vs. 73 Wayne County, 76 Michigan) - the two 2024 figures conflict and both are reported. A peer-reviewed study of the 30 most populous cities reports 72.75 years for Detroit for the pooled 2017-2019 period (healthiest-to-lowest range 72.75 Detroit to 83.15 San Francisco); this is a three-year estimate, so it was not assigned to a single year. Years 2005-2009, 2011-2014, 2016-2017, 2019-2020, 2022 and 2025 were not found in the evidence. A Detroitography post references VCU/RWJF 2004-2013 life-expectancy maps but provides no numeric values.\n\n(3) FIRE/EMS RESPONSE TIME. Values here are the Detroit Fire Department's \"Code 1\" (life-threatening medical) average response times, with conversions from min:sec to decimal minutes: 2014 13:28 = 13.47; 2015 10:18 = 10.30; 2016 8:43 = 8.72; 2023 7:50 = 7.83; 2024 7:22 = 7.37 (Outlier Media separately gives 7:23 for 2024). The Detroit News reports that for each year 2017 through 2022 the average Code 1 time stayed between 8:00 and 8:30, but gives no discrete annual figures, so no points were created for those years. Other in-range figures found: ~20 minutes in 2010 (a TV news crew's average, per Bridge), 22 minutes average for medical calls in 2012 (JEMS), 18-20 minutes in the 2013 timeframe (Firehouse interview with Commissioner Simms, a range, not a point), 18 minutes when Mayor Duggan took office in January 2014 and 10:30 by April 2015 (Motor City Muckraker), 10:41 falling to 8:30 after firefighter cross-training began in April 2015 (Motor City Muckraker), 8:10 reported as of May 2016 (JEMS/WDIV) versus the department's 8:43 annual figure for 2016, roughly 7:20 (BridgeDetroit, undated recent figure), 7:33 (WDIV video), and 5:39 fire vs. 8:06 EMS in 2021 (Grokipedia - a secondary aggregator, treat with caution). NFIRS/NERIS-based figures on the Darley Insights department profile use a different, all-incident methodology and are not Code 1 times: median 5:00 with 90th percentile 8:00 for 2019-2024, 6:00/13:00 for partial-year 2025, and a 2025 average of 7:08 over all incidents. No Detroit-specific fire/EMS annual averages were found for 2005-2009.\n\n(4) POLICE PRIORITY 1 RESPONSE TIME. Values found: 2013 \"over 50 minutes\" (Bridge Michigan analysis; NIJ/COPS summary also says over 50 minutes in 2013); ~17 minutes per the Detroit Board of Police Commissioners 2014 annual report; 20 minutes in late 2015 (Bridge), though the department reported 16 minutes by July 2015 (Bridge) - both 2015 figures are in the evidence; 14.5 minutes citywide (Bridge analysis; the safesmartliving compilation dates that 14.5-minute figure to 2018, and NIJ/OJP says 14.5 in 2017), while the Detroit News reports 13:12 in 2017 rising to 14:18 in 2018 (based on a LeDuff/Neavling analysis of dispatch records) and the 2019 DPD annual report describes 2018 as \"nearly a 15 minute\" P1 response; a DPD daily-average table in the 2017 BOPC report shows 2017 P1 total response time (intake queue + travel) of 12.09 minutes. For 2019 the DPD annual report says priority 1 averaged \"just under 12 minutes\" (12.0 used here), while a 2019 police commissioner figure quoted in a GitHub analysis and a Detroit News quote from Assistant Chief/Chief White cite about 13 minutes; a WXYZ story cites 13 minutes and a companion WXYZ piece cites 12 minutes as the city's touted figure. FY2020-21 city budget presentation: 12.52 minutes. Mid-year 2023: 12:35 (12.58). Pre-bankruptcy (year before the 2013 filing) the Free Press cites about 30 minutes for priority one calls, which conflicts in magnitude with the \"over 50 minutes\" figures for 2013. No citywide Priority 1 annual average was found for 2005-2012, 2016, 2021, 2022, 2024 or 2025; a 2025-2026 analysis of the city's open \"Police Serviced 911 Calls\" dataset describes Priority 1 total response times clustering around 9-10 minutes but that is a sample-based descriptive range, not a published annual average, so it was not entered as a point. A CrimRxiv table of median response times by priority for 2016-2022 (Priority 1 between 8.40 and 9.36 minutes) does not identify the agency in the excerpt and conflicts with Detroit's published averages, so it was excluded. ACS/DPD figures for priority 2 calls and for neighborhood-level variation are not priority 1 citywide averages and were excluded."
+  },
+  "sources": [
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2022-09/Perinatal%20Epidemiology%20Report_06-22-2022_RED%20Edit_Final.pdf",
+      "title": "Perinatal Epidemiology Report 2022",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://www.cityhealthdashboard.com/MI/Detroit/metric-detail?metricId=37",
+      "title": "Detroit, MI - Life Expectancy - Neighborhood-Level, 2015 Metric Detail",
+      "favicon": "https://www.cityhealthdashboard.com/icon.ico?7e182ee0761b801c"
+    },
+    {
+      "url": "https://www.detroitnews.com/story/news/local/detroit-city/2025/05/28/detroit-wants-nurses-to-respond-to-minor-issues-instead-of-ambulances/83585257007",
+      "title": "Detroit wants nurses to respond to minor issues instead of ambulances",
+      "favicon": "https://www.gannett-cdn.com/sites/detroitnews/images/favicon.png"
+    },
+    {
+      "url": "https://darleyinsights.com/fire-departments/michigan/city-of-detroit-fire-department-08207",
+      "title": "City of Detroit Fire Department, MI: Stats, Response Times & Contact",
+      "favicon": "https://darleyinsights.com/favicon-32x32.png"
+    },
+    {
+      "url": "https://www.safesmartliving.com/average-police-response-time",
+      "title": "Average Police Response Times In The U.S. By City, State, & Crime",
+      "favicon": "https://www.safesmartliving.com/wp-content/uploads/cropped-sslv-favicon-32x32.png"
+    },
+    {
+      "url": "https://github.com/ameliayurkofsky/detroit-911-response-time",
+      "title": "GitHub - ameliayurkofsky/detroit-911-response-time: This report uses publicly available data including from the City of Detroit\u2019s \u2018Detroit\u2019s Open Data Portal\u2019 as well as \u2018Data Driven Detroit\u2019 to predict Detroit Police Department response time to emergency response calls placed from various areas of the city. \u00b7 GitHub",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png"
+    },
+    {
+      "url": "https://bridgemi.com/urban-affairs/detroit-police-improve-response-times-not-all-neighborhoods-are-equal",
+      "title": "Detroit police improve response times. But not all neighborhoods are equal. - Bridge Michigan",
+      "favicon": "https://bridgemi.com/wp-content/uploads/2025/05/cropped-android-chrome-192x192-1-32x32.png"
+    },
+    {
+      "url": "https://www.wxyz.com/news/local-news/investigations/detroit-911-thousands-in-crisis-left-waiting-for-detroit-police",
+      "title": "Detroit 911: Thousands in crisis left waiting for Detroit police",
+      "favicon": "https://www.wxyz.com/favicon-32x32.png"
+    },
+    {
+      "url": "https://transparent.city/s/YIhW-5Bu",
+      "title": "Detroit 911 Response: Priority 1 Calls Average Under 10 Minutes \u2013 Transparent.city",
+      "favicon": "https://transparent.city/favicon.svg"
+    },
+    {
+      "url": "http://corktownconnection.org/448-detroit-board-of-police-commissioners-2014-annual-report",
+      "title": "Corktown Connection Detroit - Detroit Board of Police Commissioners - 2014 Annual Report",
+      "favicon": "https://corktownconnection.org/media/system/images/joomla-favicon.svg"
+    },
+    {
+      "url": "https://www.detroitnews.com/story/news/local/detroit-city/2019/02/04/detroit-police-response-times-questioned/2744186002",
+      "title": "Detroit police response times questioned",
+      "favicon": "https://www.gannett-cdn.com/sites/detroitnews/images/favicon.png"
+    },
+    {
+      "url": "https://vitalstats.michigan.gov/osr/annuals/Infant%20Deaths%202010.pdf",
+      "title": "https://vitalstats.michigan.gov/osr/annuals/Infant%20Deaths%202010.pdf",
+      "favicon": null
+    },
+    {
+      "url": "https://vitalstats.michigan.gov/osr/chi/InDx/Trends/LHDs/trd09.html",
+      "title": "Infant Deaths Detroit City Health Department",
+      "favicon": null
+    },
+    {
+      "url": "https://www.waynehealthcares.org/detroits-infant-mortality-rate-made-a-historic-drop-heres-why-from-the-detroit-news",
+      "title": "Detroit's infant mortality rate made a historic drop. Here's why from The Detroit News",
+      "favicon": "https://www.waynehealthcares.org/wp-content/uploads/favicon.png"
+    },
+    {
+      "url": "https://www.mdch.state.mi.us/osr/InDxMain/Tab4.asp",
+      "title": "Number of Infant Deaths for Selected Cities of Residence",
+      "favicon": null
+    },
+    {
+      "url": "https://vitalstats.michigan.gov/osr/annuals/Infant%20Deaths%202020.pdf",
+      "title": "Infant Death Report 2020",
+      "favicon": null
+    },
+    {
+      "url": "https://detroitfuturecity.com/dashboard/health",
+      "title": "Health | Detroit Future City",
+      "favicon": "https://detroitfuturecity.com/wp-content/themes/DFC/images/favicon-32x32.png"
+    },
+    {
+      "url": "https://www.cityhealthdashboard.com/MI/Detroit/demographic-detail?metricId=64",
+      "title": "Detroit, MI - Life Expectancy - City-Level Demographic Detail",
+      "favicon": "https://www.cityhealthdashboard.com/icon.ico?7e182ee0761b801c"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-10/Chronic%20Conditions%20Strategic%20Issue%20with%20References%20%281%29.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-10/Chronic%20Conditions%20Strategic%20Issue%20with%20References%20%281%29.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664538",
+      "title": "Pre-pandemic trends and Black:White inequities in life expectancy across the 30 most populous U.S. cities: a population-based study",
+      "favicon": "https://pmc.ncbi.nlm.nih.gov/search/static/img/favicons/favicon-48x48.png"
+    },
+    {
+      "url": "https://www.cityhealthdashboard.com/MI/Detroit/metric-detail?metricId=64",
+      "title": "Detroit, MI - Life Expectancy - City-Level Metric Detail | City Health Dashboard",
+      "favicon": "https://www.cityhealthdashboard.com/icon.ico?7e182ee0761b801c"
+    },
+    {
+      "url": "https://bridgemi.com/michigan-government/medical-calls-dominate-fire-run-stats",
+      "title": "Medical calls dominate fire run stats - Bridge Michigan",
+      "favicon": "https://bridgemi.com/wp-content/uploads/2025/05/cropped-android-chrome-192x192-1-32x32.png"
+    },
+    {
+      "url": "https://www.jems.com/ems-operations/ground-ambulance-operations/detroit-s-efforts-to-improve-ems-response-includes-dual-role-fire-ems",
+      "title": "Detroit's Efforts to Improve EMS Response Includes Dual-Role Fire/EMS",
+      "favicon": "https://www.jems.com/wp-content/uploads/2024/02/cropped-android-chrome-512x512-1-32x32.png"
+    },
+    {
+      "url": "https://www.firehouse.com/operations-training/article/55310130/detroit-fire-department-165th-anniversary-a-case-study-in-improved-operations-morale-community-service",
+      "title": "Detroit Fire Department 165th Anniversary: A Case Study in Improved Operations, Morale & Community Service | Firehouse",
+      "favicon": "https://img.firehouse.com/files/base/cygnus/fhc/image/uploads/1623776578097-favicon.ico"
+    },
+    {
+      "url": "https://motorcitymuckraker.com/2017/04/03/detroits-ems-response-times-went-miserable-average",
+      "title": "How Detroit\u2019s EMS response times went from miserable to above average \u2013 Motor City Muckraker",
+      "favicon": "https://motorcitymuckraker.com/wp-content/uploads/2013/05/favicon.png"
+    },
+    {
+      "url": "https://motorcitymuckraker.com/2015/04/16/saving-lives-ems-response-times-plummet-under-mayor-duggans-watch",
+      "title": "Saving lives: EMS response times plummet under Mayor Duggan\u2019s watch \u2013 Motor City Muckraker",
+      "favicon": "https://motorcitymuckraker.com/wp-content/uploads/2013/05/favicon.png"
+    },
+    {
+      "url": "https://www.bridgedetroit.com/fire-department-ems-supplemental-ambulance-contracts",
+      "title": "Detroit\u2019s emergency ambulance contracts greenlit - BridgeDetroit",
+      "favicon": "https://www.bridgedetroit.com/wp-content/uploads/2022/02/cropped-BRI_logo_icon-08-sized-150x150.png?crop=1"
+    },
+    {
+      "url": "https://www.jems.com/ems-operations/detroit-ems-response-times-hit-national-average",
+      "title": "Detroit EMS Response Times Hit National Average",
+      "favicon": "https://www.jems.com/wp-content/uploads/2024/02/cropped-android-chrome-512x512-1-32x32.png"
+    },
+    {
+      "url": "https://grokipedia.com/page/Detroit_Fire_Department",
+      "title": "Detroit Fire Department \u2014 Grokipedia",
+      "favicon": "https://grokipedia.com/favicon.ico"
+    },
+    {
+      "url": "https://www.freep.com/story/news/local/michigan/detroit/2023/07/18/detroit-bankruptcy-anniversary/70364942007",
+      "title": "Detroit after the bankruptcy: We've changed in these 7 ways",
+      "favicon": "https://www.gannett-cdn.com/sites/freep/images/favicon.png"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8tA8w9YlCms",
+      "title": "Detroit invests in first-responders, boosts response times",
+      "favicon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+    },
+    {
+      "url": "https://outliermedia.org/detroit-fire-department-2025-26-budget-hearing",
+      "title": "Detroit Fire Department budget hearing for 2025-2026",
+      "favicon": "https://outliermedia.org/wp-content/uploads/2024/09/cropped-outlier-media-icon-32x32.png"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-01/Annual%20Report_2019_LQ_Spread.pdf",
+      "title": "[PDF] 2019 Detroit Police Department Annual Report",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-02/2020-2021%20Community%20Budget%20Priorities%20Presentation.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2020-02/2020-2021%20Community%20Budget%20Priorities%20Presentation.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://detroitfuturecity.com/wp-content/uploads/2024/10/Creating-A-Healthy-Detroit_Oct_2024.pdf",
+      "title": "CREATING A HEALTHY DETROIT:",
+      "favicon": "https://detroitfuturecity.com/wp-content/themes/DFC/images/favicon-32x32.png"
+    },
+    {
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2019-03/DBOPC_AR2017_Web.pdf",
+      "title": "https://detroitmi.gov/sites/detroitmi.localhost/files/2019-03/DBOPC_AR2017_Web.pdf",
+      "favicon": "https://detroitmi.gov/themes/custom/detroitminew/favicon.ico"
+    },
+    {
+      "url": "https://www.wxyz.com/news/local-news/investigations/watch-the-7-investigators-documentary-on-detroit-911-response-times",
+      "title": "Watch the 7 Investigators documentary on Detroit 911 response times",
+      "favicon": "https://www.wxyz.com/favicon-32x32.png"
+    },
+    {
+      "url": "https://www.ojp.gov/pdffiles1/nij/254326.pdf",
+      "title": "Evidence-Based Policing in 45 Small Bytes",
+      "favicon": "https://www.ojp.gov/themes/custom/ojp_uswds_sdc/assets/images/ojp/favicon.png"
+    },
+    {
+      "url": "https://www.crimrxiv.com/pub/02md8eqk",
+      "title": "Staffing Levels are the Most Important Factor Influencing Police Response Times \u00b7 CrimRxiv",
+      "favicon": "https://assets.pubpub.org/l1netmje/41594126119116.png"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T18:58:50.339230+00:00",
+  "response_time": 109.82,
+  "request_id": "0e0b0134-d0b6-4626-8604-f829f75c905b"
+}
